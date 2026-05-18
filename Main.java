@@ -24,6 +24,7 @@ public class Main {
 //        System.out.println("P1: " + pt1.toString());
 //        System.out.println("P2: " + pt2.toString());
 //        System.out.println("Length: " + plength);
+        // mr penis >3
         Point pt1 = new Point(); pt1.x = 0; pt1.y = 0;
         Point pt2 = new Point(); pt2.x = 3; pt2.y = 4;
         Segment seg1 = new Segment();

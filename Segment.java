@@ -21,3 +21,4 @@ public class Segment {
         return max;
     }
 }
+//mr.penis.segment >3
